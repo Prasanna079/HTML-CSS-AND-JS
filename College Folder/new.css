@@ -1,0 +1,25 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}.div{
+    border: 3px solid red;
+    width: 120px;
+    height: 200px;
+    margin: 20px;
+    transition: all 0.5s ease-in-out ;
+   
+
+}
+.div:hover{
+    transform: scale(2);
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 600px; */
+    /* width: 800px; */
+    border: 3px solid black;
+flex-wrap: wrap;
+}
